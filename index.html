@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Desinformación estadística · La educación en el Perú</title>
+<meta name="description" content="Investigación escolar sobre cuatro afirmaciones falsas o imprecisas sobre la educación en el Perú, contrastadas con datos oficiales.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="progress"></div>
+
+<header class="nav" id="nav">
+  <a href="#inicio" class="brand">📊 Datos &amp; Verdad</a>
+  <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false">☰</button>
+  <nav id="menu">
+    <a href="#inicio">Inicio</a><a href="#investigacion">Investigación</a><a href="#noticias">Noticias</a>
+    <a href="#estadisticas">Estadísticas</a><a href="#minidocumental">Minidocumental</a>
+    <a href="#shorts">Shorts</a><a href="#conclusion">Conclusión</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Desinformación estadística</h1>
+      <p class="sub">La educación en el Perú</p>
+      <p class="lead">Proyecto de investigación escolar: analizamos cuatro afirmaciones sobre educación, las comparamos con datos oficiales y mostramos cómo una cifra puede engañar cuando se presenta sin contexto.</p>
+      <a href="#investigacion" class="btn">Explorar investigación</a>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <div class="mock">
+        <div class="mock-head"><span class="chip red">FALSO</span><span>“1,8 de cada 100…”</span></div>
+        <div class="bars"><i style="--h:6%"></i><i style="--h:33%"></i><i style="--h:30%"></i><i style="--h:94%"></i><i style="--h:79%"></i></div>
+        <div class="mock-foot"><span class="chip green">DATO OFICIAL</span><span>ENLA 2024 · 4.º primaria</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="investigacion" class="sec light">
+  <div class="wrap">
+    <h2>¿Qué es la desinformación estadística?</h2>
+    <p class="intro">Consiste en presentar cifras, porcentajes o gráficos de manera incorrecta, manipulada o fuera de contexto para generar una percepción equivocada sobre una situación.</p>
+    <div class="grid4">
+      <article class="card reveal"><span class="ico">❌</span><h3>Porcentajes falsos</h3><p>Cifras que no coinciden con ninguna fuente oficial verificable.</p></article>
+      <article class="card reveal"><span class="ico">🧩</span><h3>Datos fuera de contexto</h3><p>Un dato antiguo o de otra población se presenta como si fuera actual y general.</p></article>
+      <article class="card reveal"><span class="ico">🌐</span><h3>Generalizaciones</h3><p>Un resultado de un grado o grupo se aplica a todo el país.</p></article>
+      <article class="card reveal"><span class="ico">⚖️</span><h3>Comparaciones incorrectas</h3><p>Se comparan indicadores que miden cosas distintas como si fueran iguales.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="noticias" class="sec dark">
+  <div class="wrap">
+    <h2>Las cuatro noticias analizadas</h2>
+    <p class="intro">Toca cada tarjeta para ver qué se afirmó, qué dicen realmente los datos y cómo se comprobó.</p>
+    <div id="news-list"></div>
+  </div>
+</section>
+
+<section id="estadisticas" class="sec light">
+  <div class="wrap">
+    <h2>Los datos frente a la desinformación</h2>
+    <div class="bignums">
+      <div><b>32,8 %</b><span>nivel satisfactorio en lectura<br>ENLA 2024, 4.º primaria</span></div>
+      <div><b>29,5 %</b><span>nivel satisfactorio en matemática<br>ENLA 2024, 4.º primaria</span></div>
+      <div><b>94,1 %</b><span>acceso a Aprendo en Casa en primaria<br>oct.–dic. 2020</span></div>
+      <div><b>2,5 %</b><span>deserción escolar<br>2023-2024</span></div>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Noticia</th><th>Afirmación cuestionada</th><th>Dato real</th><th>Problema estadístico</th></tr></thead>
+        <tbody>
+          <tr><td>1 · Herbert Caller <span class="chip red">Falso</span></td><td>1,8 de cada 100 niños comprenden lo que leen o resuelven operaciones.</td><td>32,8 % lectura y 29,5 % matemática (ENLA 2024, 4.º primaria).</td><td>Cifra que no corresponde a ningún resultado nacional; además, los datos reales son solo de un grado.</td></tr>
+          <tr><td>2 · Guillermo Bermejo <span class="chip red">Falso</span></td><td>9 de cada 10 no entienden lo que leen al terminar quinto de secundaria.</td><td>Sin evaluación actual. En 2004, menos del 10 % alcanzó el nivel suficiente.</td><td>Dato histórico presentado como si fuera actual.</td></tr>
+          <tr><td>3 · Pedro Castillo <span class="chip red">Falso</span></td><td>Solo el 26 % de escolares accedió a Aprendo en Casa en 2020.</td><td>Inicial 83,2 %; primaria 94,1 %; secundaria 79,1 % (INEI, oct.–dic. 2020).</td><td>Cifra muy inferior a la de las fuentes oficiales.</td></tr>
+          <tr><td>4 · Ángela Ccanto <span class="chip orange">Impreciso</span></td><td>3 de cada 100 estudiantes abandonan el colegio.</td><td>Deserción 2,5 % (2023-2024); cerca de 3 de cada 10 mayores de 15 años sin secundaria completa.</td><td>No explica qué indicador usa: deserción anual y secundaria no culminada miden cosas distintas.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="minidocumental" class="sec av">
+  <div class="wrap">
+    <h2>Nuestro minidocumental</h2>
+    <p class="intro">Una investigación sobre la desinformación estadística en la educación peruana.</p>
+    <div class="doc-card">
+      <div class="player ratio169" id="doc-player"></div>
+      <div class="doc-info">
+        <h3 id="doc-title"></h3>
+        <p id="doc-desc"></p>
+        <h4>Créditos</h4><p id="doc-credits"></p>
+        <h4>Participantes</h4><ul id="doc-people"></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="shorts" class="sec av alt">
+  <div class="wrap">
+    <h2>Nuestros shorts</h2>
+    <p class="intro">Tres videos cortos para explicar la desinformación estadística.</p>
+    <div class="shorts-grid" id="shorts-grid"></div>
+  </div>
+</section>
+
+<section id="conclusion" class="sec light">
+  <div class="wrap narrow">
+    <h2>Conclusión</h2>
+    <p>La desinformación estadística sobre la educación en el Perú es un problema importante porque puede generar una percepción equivocada sobre la verdadera situación educativa del país. Los casos analizados demuestran cómo algunas cifras pueden presentarse de manera incorrecta, exagerada o sin contexto, causando confusión en la población.</p>
+    <p>También comprendimos que no basta con conocer un porcentaje o una cantidad, sino que es necesario investigar de dónde provienen los datos, a qué población pertenecen y de qué año son. Las estadísticas oficiales permiten contrastar las afirmaciones y comprender mejor los problemas educativos.</p>
+    <p>Finalmente, este trabajo nos enseña la importancia de desarrollar un pensamiento crítico y no creer todo lo que vemos en las redes sociales o en las noticias. Debemos verificar la información antes de compartirla, utilizar fuentes confiables y aprender a interpretar correctamente los datos estadísticos. La estadística no solo sirve para presentar números, sino también para comprender la realidad y evitar que la desinformación influya en nuestras opiniones y decisiones.</p>
+  </div>
+</section>
+
+<section id="fuentes" class="sec dark">
+  <div class="wrap">
+    <h2>Fuentes y referencias</h2>
+    <div class="grid4">
+      <a class="card src" href="https://perucheck.pe/" target="_blank" rel="noopener"><h3>PerúCheck</h3><p>Verificación de datos</p></a>
+      <a class="card src" href="https://www.gob.pe/minedu" target="_blank" rel="noopener"><h3>Ministerio de Educación</h3><p>ENLA y estadísticas educativas</p></a>
+      <a class="card src" href="https://www.inei.gob.pe/" target="_blank" rel="noopener"><h3>INEI</h3><p>Estadísticas oficiales</p></a>
+      <a class="card src" href="https://www.defensoria.gob.pe/" target="_blank" rel="noopener"><h3>Defensoría del Pueblo</h3><p>Informes y vigilancia</p></a>
+    </div>
+    <h3 class="verif">Verificaciones de cada noticia</h3>
+    <ul class="verif-list" id="verif-list"></ul>
+  </div>
+</section>
+</main>
+
+<footer><p>Desinformación estadística sobre la educación en el Perú · Proyecto de investigación escolar</p></footer>
+<button id="top" aria-label="Volver al inicio">↑</button>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="javascript.js"></script>
+</body>
+</html>
