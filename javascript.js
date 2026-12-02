@@ -1,12 +1,12 @@
 /* =========================================================
    CONFIGURACIÓN DE VIDEOS — EDITA SOLO ESTA PARTE
-   - src: ruta a un MP4 (ej. "videos/minidocumental.mp4")
+   - src: nombre del MP4 subido al repositorio (ej. "LAVERDAD.mp4")
    - youtube: enlace de YouTube (ej. "https://youtu.be/XXXXXXXXXXX")
    - poster: ruta a la imagen de portada/miniatura (ej. "img/portada.jpg")
    Si src y youtube están vacíos se muestra "EN PREPARACIÓN".
    ========================================================= */
 const MINIDOCUMENTAL = {
-  src: "LA-VERDAD.mp4",
+  src: "LAVERDAD.mp4",
   poster: "",
   titulo: "La verdad sobre la educación en el Perú",
   descripcion: "Una investigación sobre la desinformación estadística en la educación peruana.",
@@ -15,22 +15,10 @@ const MINIDOCUMENTAL = {
 };
 const SHORTS = [
   { titulo: "¿Desinformación estadística?", descripcion: "Cómo una cifra sin contexto puede cambiar la percepción de la educación.", src: "DESINFORMACION.mp4", youtube: "", poster: "" },
-  { titulo: "¿Conoces estas cuatro afirmaciones sobre la educación peruana?", descripcion: "Resumen de las cuatro afirmaciones analizadas y sus datos reales.", src: "CUATRO-AFIRMACIONES.mp4", youtube: "", poster: "" },
+  { titulo: "¿Conoces estas cuatro afirmaciones sobre la educación peruana?", descripcion: "Resumen de las cuatro afirmaciones analizadas y sus datos reales.", src: "CUATRO AFIRMACIONES.mp4", youtube: "", poster: "" },
   { titulo: "¿Sabías que una estadística puede parecer verdadera, pero estar presentada de manera engañosa?", descripcion: "Preguntas clave: fuente, año, población e indicador.", src: "ESTADISTICA.mp4", youtube: "", poster: "" }
 ];
-const MINIDOCUMENTAL = {
-  src: "",
-  poster: "",
-  titulo: "Desinformación estadística en la educación peruana",
-  descripcion: "Una investigación sobre la desinformación estadística en la educación peruana.",
-  creditos: "Proyecto de investigación escolar. (Agrega aquí colegio, curso y docente.)",
-  participantes: ["Integrante 1", "Integrante 2", "Integrante 3"]
-};
-const SHORTS = [
-  { titulo: "SHORT 01: ¿Cómo se manipulan las estadísticas educativas?", descripcion: "Cómo una cifra sin contexto puede cambiar la percepción de la educación.", src: "", youtube: "", poster: "" },
-  { titulo: "SHORT 02: Cuatro casos de desinformación sobre la educación en el Perú.", descripcion: "Resumen de las cuatro afirmaciones analizadas y sus datos reales.", src: "", youtube: "", poster: "" },
-  { titulo: "SHORT 03: ¿Cómo reconocer una estadística falsa?", descripcion: "Preguntas clave: fuente, año, población e indicador.", src: "", youtube: "", poster: "" }
-];
+
 
 /* ---------------- DATOS DE LAS NOTICIAS ---------------- */
 const NEWS = [
