@@ -11,7 +11,7 @@ const MINIDOCUMENTAL = {
   titulo: "La verdad sobre la educación en el Perú",
   descripcion: "Una investigación sobre la desinformación estadística en la educación peruana.",
   creditos: "Curso: Comunicaciones Digitales. Docente: CHRISTOPHER ALBERTO MARTINEZ SAENZ",
-  participantes: ["CASO PERLA GERARDO", "JEREMY EDWIN TORRES NOLASCO"]
+   participantes: ["CASO PERLA GERARDO", "JEREMY EDWIN TORRES NOLASCO", "DAYANA NICOLE ARTEAGA AVALOS (NO HIZO NADA PARA ESTE LRPD FINAL)"]
 };
 const SHORTS = [
   { titulo: "¿Desinformación estadística?", descripcion: "Cómo una cifra sin contexto puede cambiar la percepción de la educación.", src: "DESINFORMACION.mp4", youtube: "", poster: "" },
