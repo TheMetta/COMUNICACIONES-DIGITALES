@@ -6,6 +6,19 @@
    Si src y youtube están vacíos se muestra "EN PREPARACIÓN".
    ========================================================= */
 const MINIDOCUMENTAL = {
+  src: "LA-VERDAD.mp4",
+  poster: "",
+  titulo: "La verdad sobre la educación en el Perú",
+  descripcion: "Una investigación sobre la desinformación estadística en la educación peruana.",
+  creditos: "Curso: Comunicaciones Digitales. Docente: CHRISTOPHER ALBERTO MARTINEZ SAENZ",
+  participantes: ["CASO PERLA GERARDO", "JEREMY EDWIN TORRES NOLASCO"]
+};
+const SHORTS = [
+  { titulo: "¿Desinformación estadística?", descripcion: "Cómo una cifra sin contexto puede cambiar la percepción de la educación.", src: "DESINFORMACION.mp4", youtube: "", poster: "" },
+  { titulo: "¿Conoces estas cuatro afirmaciones sobre la educación peruana?", descripcion: "Resumen de las cuatro afirmaciones analizadas y sus datos reales.", src: "CUATRO-AFIRMACIONES.mp4", youtube: "", poster: "" },
+  { titulo: "¿Sabías que una estadística puede parecer verdadera, pero estar presentada de manera engañosa?", descripcion: "Preguntas clave: fuente, año, población e indicador.", src: "ESTADISTICA.mp4", youtube: "", poster: "" }
+];
+const MINIDOCUMENTAL = {
   src: "",
   poster: "",
   titulo: "Desinformación estadística en la educación peruana",
