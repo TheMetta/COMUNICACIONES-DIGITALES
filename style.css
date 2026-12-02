@@ -108,7 +108,7 @@ tr:hover td{background:#f5f9ff}
 .shorts-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:26px}
 .short{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:22px;padding:16px;transition:.3s}
 .short:hover{transform:translateY(-6px);border-color:var(--sky)}
-.short .player{max-width:320px;margin:0 auto 16px}
+.short .player video{object-fit:cover}
 .short h3{font-size:1.02rem;margin:8px 0}
 .short .chip{background:var(--orange)}
 .short .chip.live{background:var(--green)}
