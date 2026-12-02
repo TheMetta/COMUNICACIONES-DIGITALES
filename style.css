@@ -94,21 +94,21 @@ tr:hover td{background:#f5f9ff}
 /* Audiovisual */
 .sec.av{background:radial-gradient(circle at 15% 0,#1a3f95,transparent 45%),#070f24;color:#fff}
 .sec.av.alt{background:radial-gradient(circle at 85% 0,#0f5d86,transparent 45%),#070f24}
-.doc-card{display:grid;grid-template-columns:1.6fr 1fr;gap:28px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:24px;padding:22px}
+.doc-card{display:grid;grid-template-columns:1fr;gap:28px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:24px;padding:22px}
 .doc-info h3{font-size:1.5rem;margin-bottom:10px}
 .doc-info h4{margin:16px 0 4px;color:var(--sky);font-size:.95rem}
 .doc-info ul{padding-left:20px}
 .player{position:relative;border-radius:16px;overflow:hidden;background:#0d1b3f center/cover no-repeat;border:2px dashed rgba(255,255,255,.25)}
 .player.ready{border:0;background-color:#000}
 .ratio169{aspect-ratio:16/9}.ratio916{aspect-ratio:9/16}
-.player video,.player iframe{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover}
+.player video,.player iframe{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:contain;background:#000}
 .placeholder{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;padding:16px;background:linear-gradient(160deg,rgba(47,123,255,.25),rgba(7,15,36,.6))}
 .placeholder .play{width:68px;height:68px;border-radius:50%;background:var(--blue);display:grid;place-items:center;font-size:1.6rem;box-shadow:0 0 0 10px rgba(47,123,255,.25)}
 .placeholder strong{font-family:'Sora',sans-serif;letter-spacing:.03em}
 .shorts-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:26px}
 .short{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:22px;padding:16px;transition:.3s}
 .short:hover{transform:translateY(-6px);border-color:var(--sky)}
-.short .player{max-width:260px;margin:0 auto 16px}
+.short .player{max-width:320px;margin:0 auto 16px}
 .short h3{font-size:1.02rem;margin:8px 0}
 .short .chip{background:var(--orange)}
 .short .chip.live{background:var(--green)}
